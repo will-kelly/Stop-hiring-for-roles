@@ -149,11 +149,7 @@ Make it official.
 
 ---
 
-## More
 
-- [Signature essays →](#)
-- [Visual framework →](#)
-- [Short manifesto →](#)
 
 This work is licensed under MIT. Feel free to fork, remix, and distribute.
 
